@@ -1,6 +1,6 @@
 ---
 name: sigmaos-journald-maintenance
-description: Maintain SigmaOS-journald (system): Journald
+description: "Maintain SigmaOS-journald (system): Journald"
 ---
 
 # SigmaOS-journald Maintenance & Parity Skill
