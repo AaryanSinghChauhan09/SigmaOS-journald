@@ -7,7 +7,7 @@ description = "journald — journalctl output parsers (short/iso/json/verbose) a
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-journald"]
 depends_on = []
 
 [maturity]
