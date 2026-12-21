@@ -1,6 +1,6 @@
 # SigmaOS-journald
 
-- **Description:** Journald
+- **Description:** SigmaOS-journald — Observability component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~482 non-empty LOC
 - **Tests:** `tests/` present
