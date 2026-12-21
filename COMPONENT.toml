@@ -3,7 +3,7 @@ name = "SigmaOS-journald"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Journald"
+description = "SigmaOS-journald — Observability component for SigmaOS."
 upstream = []
 
 [contract]
