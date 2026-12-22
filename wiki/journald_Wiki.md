@@ -4,7 +4,7 @@ Journald
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-journald`
 - **Maturity:** Implemented
 - **Language:** rust
 
