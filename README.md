@@ -1,6 +1,6 @@
 # SigmaOS-journald
 
-- **Description:** SigmaOS-journald — Observability component for SigmaOS.
+- **Description:** journald — journalctl output parsers (short/iso/json/verbose), syslog priority mapping, journalctl backend dispatch
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~482 non-empty LOC
 - **Tests:** `tests/` present

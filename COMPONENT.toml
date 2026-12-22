@@ -3,7 +3,7 @@ name = "SigmaOS-journald"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "journald — journalctl output parsers (short/iso/json/verbose) and"
+description = "journald — journalctl output parsers (short/iso/json/verbose), syslog priority mapping, journalctl backend dispatch"
 upstream = []
 
 [contract]

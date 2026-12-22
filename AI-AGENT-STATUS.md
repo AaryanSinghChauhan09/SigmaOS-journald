@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-journald
-- **Description:** journald — journalctl output parsers (short/iso/json/verbose) and
+- **Description:** journald — journalctl output parsers (short/iso/json/verbose), syslog priority mapping, journalctl backend dispatch
 - **Implementation:** Rust — 3 source file(s), ~492 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3

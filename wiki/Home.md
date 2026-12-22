@@ -4,7 +4,7 @@ Journald
 
 ## Overview
 
-`SigmaOS-journald` — journald — journalctl output parsers (short/iso/json/verbose) and. It follows the fleet-wide
+`SigmaOS-journald` — journald — journalctl output parsers (short/iso/json/verbose), syslog priority mapping, journalctl backend dispatch. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
